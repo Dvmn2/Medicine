@@ -3,30 +3,14 @@
   "id": "medicine",
   "version": "${version}",
   "name": "Medicine",
-  "description": "",
-  "authors": [],
+  "description": "Client companion of the MedicinePlugin: draws a body diagram with injuries, need meters and the unconscious screen.",
+  "authors": ["DVMN2"],
   "contact": {},
   "license": "All-Rights-Reserved",
-  "icon": "assets/medicine/icon.png",
   "environment": "client",
   "entrypoints": {
-    "fabric-datagen": [
-      "net.dvmn2.medicine.client.MedicineDataGenerator"
-    ],
-    "client": [
-      "net.dvmn2.medicine.client.MedicineClient"
-    ],
-    "main": [
-      "net.dvmn2.medicine.Medicine"
-    ]
+    "client": ["net.dvmn2.medicine.client.MedicineClient"]
   },
-  "mixins": [
-    "medicine.mixins.json",
-    {
-      "config": "medicine.client.mixins.json",
-      "environment": "client"
-    }
-  ],
   "depends": {
     "fabricloader": ">=${loader_version}",
     "fabric-api": "*",
